@@ -1,0 +1,2 @@
+http://sql-ex.ru/learn_exercises.php
+http://www.sqlservercentral.com/Training/
